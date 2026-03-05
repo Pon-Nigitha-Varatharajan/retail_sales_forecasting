@@ -1,0 +1,54 @@
+# Virtual Environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter (if ever used later)
+.ipynb_checkpoints/
+
+# Mac system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Model files
+models/*.pkl
+models/*.joblib
+
+# Large processed outputs
+data/processed/*.parquet
+data/processed/*.csv
+
+# Generated reports
+reports/figures/*.png
+reports/figures/*.jpg
+
+# Logs
+*.log
+
+# Streamlit cache
+.streamlit/
+
+# Temporary files
+*.tmp
+*.bak
+
+# pytest cache
+.pytest_cache/
+
+# build folders
+dist/
+build/
+
+# coverage
+.coverage
+htmlcov/
+
+# local secrets
+.env.local
